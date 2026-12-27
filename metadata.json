@@ -1,0 +1,6 @@
+{
+  "name": "The 2026 Archive",
+  "description": "An interactive developer year-in-review documenting Fiyin's 2026: building products, learning systems, breaking things, recovering production data, and preparing for 2027.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
