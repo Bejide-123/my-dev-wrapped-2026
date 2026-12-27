@@ -258,7 +258,7 @@ export function WrappedWidgets({ mode = 'section' }: WrappedWidgetsProps) {
           <span className="font-mono-tech text-[10px] text-[#F4F1EA]/55">
             {githubData.defaultActiveDays
               ? `${githubData.defaultActiveDays} active days`
-              : `Peak month: ${githubData.bestMonth} · ${githubData.bestDay}s`}
+              : `Peak month: ${githubData.bestMonth} · Best day: ${githubData.bestDay}`}
           </span>
           <a
             href={githubUrl}
